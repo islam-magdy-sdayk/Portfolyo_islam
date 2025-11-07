@@ -1,0 +1,44 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+html{
+    scroll-behavior: smooth;
+    background-color: black
+    
+};
+body{
+    @apply bg-black text-zinc-50;
+    
+};
+.reveal-up{
+    @apply translate-y-20 opacity-0
+}
+.container{
+    @apply px-4 mx-auto lg:px-8 xl:max-w-6xl;
+};
+.section{
+    @apply pt-20 md:pt-32
+};
+
+.img-box{
+    @apply bg-zinc-700 overflow-hidden
+};
+.img-covr{
+    @apply w-full h-full object-cover
+};
+.headline-1{
+    @apply text-5xl leading-tight font-semibold md:text-[55px] md:leading-[1.15]
+};
+
+.heandline-2{
+    @apply text-3xl md:text-4xl md:leading-tight font-semibold
+};
+.title-1{
+    @apply text-[22px] font-normal
+};
+.label{
+    @apply block text-zinc-200 text-sm font-normal mb-2
+};
+/* .textDatee {
+    @apply block outline-none w-full px-3 py-3 text -sm rounded-xl ring-1 ring-inset ring-transparent transition-shadow hover:ring-zinc-50/5 focus:ring-sky-400 focus:ring-2
+}; */
