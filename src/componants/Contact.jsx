@@ -1,15 +1,20 @@
 import React from 'react'
 
+
 const socialinks=[ 
   {
     href:"https://github.com/islam-magdy-sdayk?tab=repositories",
     icon:<i class="fa-brands fa-github"></i>,
     alt:'GitHub'
   },  {
+    href:"https://vercel.com/islam-magdy-sedik-s-projects",
+    icon:<i class="fa-solid fa-caret-up"></i>,
+    alt:'vercel'
+  }, {
     href:"https://islamsadik13121989@gmail.com",
     icon:<i class="fa-solid fa-envelope-open"></i>,
     alt:'gmail'
-  },
+  }
 ]
 
 const Contact = () => {

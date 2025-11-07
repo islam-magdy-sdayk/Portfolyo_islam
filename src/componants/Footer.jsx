@@ -24,11 +24,16 @@ const sitemap=[
   {
     label:"GitHub",
     href:"https://github.com/islam-magdy-sdayk?tab=repositories"
-  }, 
+  },
+        {
+    label:"Vercel",
+    href:"https://vercel.com/islam-magdy-sedik-s-projects"
+  },  
     {
     label:"Email",
     href:"https://islamsadik13121989@gmail.com"
-  }, 
+  }
+
 ]
 
 const Footer = () => {
@@ -46,7 +51,8 @@ const Footer = () => {
           <div className='grid grid-cols-2 gap-4 md:pl-20'>
             <div>
               <p className='mb-2 reveal-up'>
-                socials
+                Sitemap
+                
               </p>
               <ul>
                 {socials.map(({href,label},key)=>(
@@ -58,7 +64,7 @@ const Footer = () => {
             </div>
             <div>
               <p className='mb-2 '>
-                Sitemap
+                socials
               </p>
               <ul>
                 {sitemap.map(({href,label},key)=>(
